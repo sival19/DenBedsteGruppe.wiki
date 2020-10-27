@@ -1,0 +1,121 @@
+Logbog til gruppe 1 T1.
+
+
+
+Log d.22/9.20  uge 39
+
+Aftaler:
+- Gruppen mødes hver tirsdag fra 8.15-8.30 og til og med forelæsningen 14.00 den pågældende dag.
+
+Den følgende uge:
+- Der skal udarbejdes en samarbejdsaftale og undersøge projektgrundlag.
+- En gruppekontrakt er blevet udarbejdet, som skal gennemses af Anne Cathrine (grundet hendes fravær), så hun har mulighed for, at komme med inputs.
+ 
+Fraværende: Anne Cathrine, pga. hovedpine.
+
+------------------------------------------------------------------------------------------------------------------------
+
+Log d.29/9.20  uge 40
+
+- I dialog med Henrik (instruktor) ang. problemformulering.
+- Udarbejdet en problemanalyse og problemformulering samt underspørgsmål.
+  Dette blev gjort ved at gruppen brainstormede idéer til problemformuleringer, for alle FN's verdensmål (se evt. det fælles Google drive, 
+  "Problemformulering" for brainstormen).
+- Der blev skabt en præsentation af projektgrundlaget ("poster").
+- Alt materiale blev gemt i en fælles Google Drive.
+- Der blev fundet relevant litteratur om fattigdom og ulighed.
+
+Bonus:
+Vi har spist hindbærsnitter.
+
+
+Fraværende: Ingen.
+
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 01.10.20  uge 40
+
+Efter sidste møde d. 29.10, sendte gruppen nogle spørgsmål til Henrik (instruktor), for at få feedback på det udarbejdet projektgrundlag.
+
+Rettelser:
+- Uddybede problemanalysen.
+- Udarbejdede et problemtræ.
+- Ændrede problemformuleringen.
+
+Fraværende: Ingen.
+
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 06.10.20  uge 41
+
+Præsentation af projektgrundlag
+
+Grundet feedback efter præsentationen blev følgende punkter ændret/modificeret:
+- Problemformulering: "Hvordan kan man oplyse om hvorfor fattigdom og ulighed er et problem, gennem et læringsspil?"
+- Uddybelse/ændring af metode punktet.
+
+Under spørgsmål:
+- Hver især blev tildelt et under spørgsmål, som vedkommende svarede på, med bl.a. relevant litteratur/undersøgelser som argumentation.
+
+
+Brainstorm - ift. World of Zuul
+- Rum, personer, pointsystem/belønningssystem, objekter, karakterer, mål
+
+
+"Flow chart"
+- Udarbejdet en forløbende skitse, af rum i det kommende læringsspil (se fælles GitHub)
+  For tekst oversigt, se gruppe Google Drive, "Flow chart til skitse af spillet".
+
+
+Næste møde:
+- Efter efterårsferien (uge 42), gruppen mødes ikke i 42.
+
+
+Mail til Henrik (instruktor)
+- Den opdaterede poster, samt "flow chart" dokumentet, som der ønskes feedback på.
+- Der ønskes feedback på udkast af besvarelserne af underspørgsmålene.
+
+
+Posteren skal officielt afleveres fredag d. 09.10.20 og gruppen er opmærksom på dette.
+
+
+Fraværende: Ingen.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 20.10.20  uge 43
+
+Dagsorden:
+- Hvad et dokument i fælles drev "Kravspecifikation", som indeholder samtlige krav til projektet, funktionelle samt ikke-funktionelle.
+- Navne- og udsagnsord analyse.
+- Skabte et CRC kort
+- Påbegyndte et UML diagram
+
+Mail til Henrik (instruktor):
+- Ændrede problemformuleringen til: Hvad er konsekvenserne ved økonomisk ulighed i samfundet og hvordan viser man det gennem et læringsspil?
+- Feedback på "Kravspecifikation" dokumentet.
+- Feedback på CRC kort.
+- Feedback på UML diagram.
+
+
+Fraværende: Lars, grundet sygdom.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 27.10.20   uge 44
+
+- I selskab med Henrik, bearbejdede vi UML diagrammet.
+  - Flere ændringer, deriblandt en ny class 'Controller'.
+  - Klasserne 'Characters' og 'Item' extender nu til 'InteractiveObjects'.
+
+- 
+
+
+Mail til Henrik (instruktor):
+- 
+
+Fraværende: Ingen.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d.    uge 
+
+
+------------------------------------------------------------------------------------------------------------------------
