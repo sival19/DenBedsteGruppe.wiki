@@ -106,7 +106,17 @@ Log d. 27.10.20   uge 44
   - Flere ændringer, deriblandt en ny class 'Controller'.
   - Klasserne 'Characters' og 'Item' extender nu til 'InteractiveObjects'.
 
-- 
+- Opdeler gruppen i tre grupper af to personer hver.
+   
+   Gruppe 1: Anne Cathrine og Nadia.
+   Gruppe 2: Lars og Nicolaj
+   Gruppe 3: Faezeh og Simon.
+
+ - Uddelegerer kode arbejdet, opdelt i de forskellige Class (med udgangspunkt i UML diagrammet).
+   
+   Gruppe 1: InterActiveObject, Items og Inventories.
+   Gruppe 2: GameController og Player.
+   Gruppe 3: Room, Characters og Tasks.
 
 
 Mail til Henrik (instruktor):
