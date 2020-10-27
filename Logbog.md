@@ -115,12 +115,21 @@ Log d. 27.10.20   uge 44
  - Uddelegerer kode arbejdet, opdelt i de forskellige Class (med udgangspunkt i UML diagrammet).
    
    Gruppe 1: InterActiveObject, Items og Inventories.
-   Gruppe 2: GameController og Player.
-   Gruppe 3: Room, Characters og Tasks.
+   Gruppe 2: Room, Characters og Tasks.
+   Gruppe 3: GameController og Player. 
 
+- Det udarbejde kode:
+  - Gruppe 1: To metoder virker ikke.
+  - Gruppe 2: Room, Tasks. Characters er relativt færdigt.
+  - Gruppe 3: Føler sig færdige, men mangler bekræftelse på at koden virker efter hensigten.
 
 Mail til Henrik (instruktor):
-- 
+- Sender mail d. 29.10.20 
+
+
+Aftale til næste gang og følgende:
+- Hver gruppe skal skrive en individuelt opdatering af deres proces (ift. kode skrivning), til hver gruppe møde.
+
 
 Fraværende: Ingen.
 ------------------------------------------------------------------------------------------------------------------------
