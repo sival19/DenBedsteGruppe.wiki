@@ -136,6 +136,9 @@ Fraværende: Ingen.
 
 Log d. 03.11.20    uge 45
 
+Dagsorden:
+- Oprettede nye rum: Station, skole, restaurant, fattiggård og rigmandsgård.
+
 
 
 Fraværende: Lars - på skadestuen med hans kæreste.
