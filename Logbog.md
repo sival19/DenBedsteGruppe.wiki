@@ -138,8 +138,15 @@ Log d. 03.11.20    uge 45
 
 Dagsorden:
 - Oprettede nye rum: Station, skole, restaurant, fattiggård og rigmandsgård.
-
+- (Forsøgte) Tilknyttede Item(s) til Room (rummene).
+- Ift. til præsentation af uddrag af projektrapport, fremlæggelse d. 10.11, blev arbejdet opdelt individuelt mellem de tilstedeværende.
 
 
 Fraværende: Lars - på skadestuen med hans kæreste.
+------------------------------------------------------------------------------------------------------------------------
+
+Log d. 10.11    uge 46
+
+
+Fraværende:
 ------------------------------------------------------------------------------------------------------------------------
