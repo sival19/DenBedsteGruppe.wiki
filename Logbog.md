@@ -145,6 +145,15 @@ Dagsorden:
 Fraværende: Lars - på skadestuen med hans kæreste.
 ------------------------------------------------------------------------------------------------------------------------
 
+Log d. 09.11    uge 46
+
+Dagsorden:
+Gruppen mødes for at gennemgå rapporten, ift. præsentation af projekt tirsdag d. 09.11.20.
+
+
+Fraværende: Lars - ingen begrundelse.
+------------------------------------------------------------------------------------------------------------------------
+
 Log d. 10.11    uge 46
 
 
