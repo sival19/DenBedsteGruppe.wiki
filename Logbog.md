@@ -156,6 +156,10 @@ Fraværende: Lars - ingen begrundelse.
 
 Log d. 10.11    uge 46
 
+Dagsorden:
+- Præsentation af projektion
 
-Fraværende:
+
+
+Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
