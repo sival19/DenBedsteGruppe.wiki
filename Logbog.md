@@ -163,3 +163,32 @@ Dagsorden:
 
 Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
+Log d. 12.11    uge 46
+
+Gruppen mødtes på skolen, efter forelæsningen (08-10) (forelæsningen blev elektronisk).
+
+Dagsorden:
+- Ændrede spillets grundlag.
+
+  I stedet for at spillet er statisk, i form af at man skal løse opgaver (tasks), skal man nu forsøge at udfylde en 'uligheds bar'.
+  Dette gøres ved at samle objekter (items) op, som man finder i forskellige rum, eller ved at snakke med andre karakterer som muligvis giver brugeren
+  items.
+  Disse items, om man finder dem eller får dem, er af forskellige typer. Fx tøj, mad, medicin osv.
+  Brugeren får fuldt point ved at give et objekt af en type, til en person der har det største behov for det.
+  Hvis brugeren giver objektet til en karakter, som har et mindre behov end andre, vil man få en mængde point, men ikke fuldt point.
+
+  Udover dette, skal der også være et variabel, der angiver hvor mange brugeren kan give objekter væk, altså en bestemt mængde, fx 25.
+  Når brugeren har opbrugt alle sine forsøg (25 i dette eksempel), afsluttes spillet og brugeren vurderes ift. sin 'uligheds bar', hvor godt man har 
+  præsteret.
+
+  Denne version, fremfor den tidligere mere statiske version, giver mere dynamik. Brugeren skal nu tage bevidste valg, ift. til at give objekter væk, og 
+  der skal være mulighed for at kunne gå opdagelse imellem rum og interagere med karakterer.
+
+
+Fraværende: Anne-Cathrine - grundet hovedpine.
+------------------------------------------------------------------------------------------------------------------------
+Log d. 17.11    uge 47
+
+
+Fraværende:
+------------------------------------------------------------------------------------------------------------------------
