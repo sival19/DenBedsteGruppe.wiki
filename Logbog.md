@@ -202,6 +202,9 @@ Dagsorden:
   Projektrapport: Frazeh, Lars og Nicolaj
   GUI: Nada og Simon.
 
+Ændringer:
+Nicolaj:
+- Gennemarbejdede underspørgsmål nr. 5.
 
 
 
