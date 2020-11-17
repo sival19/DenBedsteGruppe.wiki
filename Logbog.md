@@ -166,6 +166,7 @@ Fraværende: Ingen
 Log d. 12.11    uge 46
 
 Gruppen mødtes på skolen, efter forelæsningen (08-10) (forelæsningen blev elektronisk).
+Mødet varede fra ca. 10-14.
 
 Dagsorden:
 - Ændrede spillets grundlag.
@@ -188,6 +189,27 @@ Dagsorden:
 Fraværende: Anne-Cathrine - grundet hovedpine.
 ------------------------------------------------------------------------------------------------------------------------
 Log d. 17.11    uge 47
+
+Henrik:
+- Berettede for Henrik om det ændrede grundlag for spillet.
+  Ingen yderligere kritik, men han anbefalede at vi opdelte gruppen i opgave, ift. at kunne nå både kode- og projektdelen.
+
+Note:
+Blive bedre til at benytte Henrik som et værktøj.
+
+Dagsorden:
+- Gruppen blev opdelt i to gruppe, en der arbejde med projektrapporten og den anden med spillet ift. til at implementere GUI.
+  Projektrapport: Frazeh, Lars og Nicolaj
+  GUI: Nada og Simon.
+
+
+
+
+Fraværende: Anne-Chatrine - grundet sygdom.
+------------------------------------------------------------------------------------------------------------------------
+Log d.     uge
+
+
 
 
 Fraværende:
