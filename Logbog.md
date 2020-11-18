@@ -11,7 +11,7 @@ Den følgende uge:
 - Der skal udarbejdes en samarbejdsaftale og undersøge projektgrundlag.
 - En gruppekontrakt er blevet udarbejdet, som skal gennemses af Anne Cathrine (grundet hendes fravær), så hun har mulighed for, at komme med inputs.
  
-Fraværende: Anne Cathrine, pga. hovedpine.
+ Fraværende: Anne Cathrine, pga. hovedpine.
 
 ------------------------------------------------------------------------------------------------------------------------
 
