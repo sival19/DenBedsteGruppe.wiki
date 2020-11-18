@@ -210,9 +210,14 @@ Nicolaj:
 
 Fraværende: Anne-Chatrine - grundet sygdom.
 ------------------------------------------------------------------------------------------------------------------------
-Log d.     uge
+Log d. 18.11.20     uge 47
 
 
+
+
+Fraværende: Anne-Cathrine - grundet sygdom, Lars - grundet en privat aftale
+------------------------------------------------------------------------------------------------------------------------
+Log d. 18.11.20     uge 47
 
 
 Fraværende:
