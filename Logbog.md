@@ -79,7 +79,7 @@ Mail til Henrik (instruktor)
 Posteren skal officielt afleveres fredag d. 09.10.20 og gruppen er opmærksom på dette.
 
 
-Fraværende: Ingen.
+ Fraværende: Ingen.
 ------------------------------------------------------------------------------------------------------------------------
 
 Log d. 20.10.20  uge 43
