@@ -212,12 +212,22 @@ Fraværende: Anne-Chatrine - grundet sygdom.
 ------------------------------------------------------------------------------------------------------------------------
 Log d. 18.11.20     uge 47
 
+De tilstedeværende arbejder med projekt, efter arbejde med workshop (8-12).
+
+Dagsorden:
+- GUI er nu blevet tilføjet, i den forstand at man kan tilkoble metoder til knapper.
+  Samtidig er adskillige baggrunde, billeder for objekter (fx en knap i form af en inventory (taske)) er nu også blevet tilføjet.
+
+- Frazeh og Nicolaj arbejder med projektrapporten.
+  Nadia og Simon arbejder med GUI i IntelliJ.
 
 
 
 Fraværende: Anne-Cathrine - grundet sygdom, Lars - grundet en privat aftale
 ------------------------------------------------------------------------------------------------------------------------
 Log d. 18.11.20     uge 47
+
+
 
 
 Fraværende:
