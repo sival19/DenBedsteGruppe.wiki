@@ -230,12 +230,13 @@ Fraværende: Anne-Cathrine - grundet sygdom, Lars - grundet en privat aftale
 Log d. 24.11.20     uge 48
 
 Dagsorden:
-- Rettede delemner i rapporten, ift. subjektiv -> objektiv.
+- Rettede/gennemlæste rapporten, ift. subjektiv -> objektiv.
 - Uddybede underspørgsmål.
 - 'Status møde'. Gruppen har skabt et overblik over både rapporten (aftjekkede Rapportkontrolskema (drev)) samt kode delen.
 
  Kode
  - Kan nu skifter scener. Dvs. hvis man bevæger sig mellem rummene, skifter baggrunden (scenen) samtidig.
+ - Tilføjede et 'Apotek' rum.
 
 
 Aftale:
