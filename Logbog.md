@@ -227,7 +227,7 @@ Dagsorden:
 
 Fraværende: Anne-Cathrine - grundet sygdom, Lars - grundet en privat aftale
 ------------------------------------------------------------------------------------------------------------------------
-Log d. 18.11.20     uge 47
+Log d. 24.11.20     uge 48
 
 
 
