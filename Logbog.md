@@ -2,7 +2,7 @@ Logbog til gruppe 1 T1.
 
 
 
-Log d.22/9.20  uge 39
+Log d. 22.9.20  uge 39
 
 Aftaler:
 - Gruppen mødes hver tirsdag fra 8.15-8.30 og til og med forelæsningen 14.00 den pågældende dag.
@@ -15,7 +15,7 @@ Den følgende uge:
 
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d.29/9.20  uge 40
+Log d.29.9.20  uge 40
 
 - I dialog med Henrik (instruktor) ang. problemformulering.
 - Udarbejdet en problemanalyse og problemformulering samt underspørgsmål.
@@ -145,7 +145,7 @@ Dagsorden:
 Fraværende: Lars - på skadestuen med hans kæreste.
 ------------------------------------------------------------------------------------------------------------------------
 
-Log d. 09.11    uge 46
+Log d. 09.11.20    uge 46
 
 Dagsorden:
 Gruppen mødes for at gennemgå rapporten, ift. præsentation af projekt tirsdag d. 09.11.20.
@@ -163,7 +163,7 @@ Dagsorden:
 
 Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
-Log d. 12.11    uge 46
+Log d. 12.11.20    uge 46
 
 Gruppen mødtes på skolen, efter forelæsningen (08-10) (forelæsningen blev elektronisk).
 Mødet varede fra ca. 10-14.
@@ -188,7 +188,7 @@ Dagsorden:
 
 Fraværende: Anne-Cathrine - grundet hovedpine.
 ------------------------------------------------------------------------------------------------------------------------
-Log d. 17.11    uge 47
+Log d. 17.11.20    uge 47
 
 Henrik:
 - Berettede for Henrik om det ændrede grundlag for spillet.
@@ -232,7 +232,7 @@ Log d. 24.11.20     uge 48
 
 
 
-Fraværende:
+Fraværende: Lars
 ------------------------------------------------------------------------------------------------------------------------
 
 
