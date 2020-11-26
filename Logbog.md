@@ -248,7 +248,11 @@ Fraværende: Lars
 Log d. 26.11.20     uge 48
 
 Ekstra møde - 10 (-10.30) - 
- 
+
+
+Dagsorden:
+- Uddybede underspørgsmål nr. 4.
+- GUI: Kan nu bevæge sig mellem rum, ved brug af knapper.
 
 
 Fraværende: Ingen
