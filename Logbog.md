@@ -257,3 +257,18 @@ Dagsorden:
 
 Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
+Log d. 01.12.20     uge 49
+
+
+Dagsorden:
+- Diskuterede/fik vejledning af Henrik ift. til kode.
+- Lars & Nicolaj arbejde med at skabe et pointsystem - ca. 70% færdig.
+- Anne-Cathrine, Frazeh, Nadia & Simon arbejde med GUI.
+
+
+Aftale:
+- Mødes igen d. 03.12.20 efter forelæsningen.
+
+
+Fraværende: Ingen
+------------------------------------------------------------------------------------------------------------------------
