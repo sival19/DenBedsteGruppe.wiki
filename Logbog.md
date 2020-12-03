@@ -275,9 +275,9 @@ Fraværende: Ingen
 Log d. 03.12.20     uge 49
 
 Dagsorden:
-
-
-
+- Lars og Nicolaj arbejdede videre med pointsystemet.
+- Ann-Cathrine og Simon arbejde med at få skiftet scene og gemme i mellem scene skiftet.
+- Frazeh og Nadia har arbejdet med intro skærmen, samt navnet for spillet.
 
 
 Fraværende: Ingen
