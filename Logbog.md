@@ -287,8 +287,8 @@ Log d. 08.12.20     uge 50
 
 Dagsorden:
 - Lars, Nicolaj og Simon arbejder med at få implementeret et pointsystem.
-
-
+- Flere genstande og karakterer er blevet tilføjet, af Frazeh og Nadia.
+- Simon har arbejdet med, at når ting bliver smidt ud af ens inventory, bliver de kaldt tilbage til dets oprindelig (spawn) rum.
 
 
 
