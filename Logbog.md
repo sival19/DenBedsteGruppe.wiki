@@ -282,3 +282,16 @@ Dagsorden:
 
 Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
+Log d. 08.12.20     uge 50
+
+
+Dagsorden:
+- Lars, Nicolaj og Simon arbejder med at få implementeret et pointsystem.
+
+
+
+
+
+
+Fraværende: Anne-Cathrine grundet hovedpine.
+------------------------------------------------------------------------------------------------------------------------
