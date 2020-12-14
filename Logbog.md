@@ -286,12 +286,47 @@ Log d. 08.12.20     uge 50
 
 
 Dagsorden:
-- Lars, Nicolaj og Simon arbejder med at få implementeret et pointsystem.
+- Lars, Nicolaj og Simon arbejder med at få implementeret et pointsystem. FÆRDIGT.
 - Flere genstande og karakterer er blevet tilføjet, af Frazeh og Nadia.
 - Simon har arbejdet med, at når ting bliver smidt ud af ens inventory, bliver de kaldt tilbage til dets oprindelig (spawn) rum.
 
 
 
 
-Fraværende: Anne-Cathrine grundet hovedpine.
+Fraværende: Anne-Cathrine, grundet hovedpine.
+------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------
+Log d. 010.12.20     uge 50
+
+Sted: Hos Nadia
+
+
+Dagsorden:
+- Ændringer i FXML. Kan nu give ting til alle personer, i alle rum.
+
+
+Fraværende: Lars, sov over sig
+------------------------------------------------------------------------------------------------------------------------
+Log d. 11.12.20     uge 50
+
+Sted: Hos Simon
+
+Dagsorden:
+- Foretager de sidste ændringer før aflevering af kode.
+  Dette indebærer at ændre point fordelingen (den mængde point man bliver tildelt, ved at give en ting væk),
+  ændre størrelse og placeringer af knapper. 
+
+
+Fraværende: Ingen
+------------------------------------------------------------------------------------------------------------------------
+Log d. 14.12.20 uge 51
+
+Sted: Elektronisk, Discord.
+
+
+Dagsorden:
+- Dialog om projektrapporten. Hvad der mangler og uddelegering af arbejdet.
+
+
+Fraværende: 
 ------------------------------------------------------------------------------------------------------------------------
