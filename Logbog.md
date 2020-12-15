@@ -328,5 +328,17 @@ Dagsorden:
 - Dialog om projektrapporten. Hvad der mangler og uddelegering af arbejdet.
 
 
-Fraværende: 
+Fraværende: Ingen
+------------------------------------------------------------------------------------------------------------------------
+Log d. 14.12.20 uge 51
+
+Sted: Hos Anne-Cathrine
+
+
+Dagsorden:
+- Dialog/viderearbejde med procesevaluering
+
+
+
+Fraværende: Lars, grundet sygdom
 ------------------------------------------------------------------------------------------------------------------------
