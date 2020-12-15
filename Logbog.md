@@ -330,15 +330,17 @@ Dagsorden:
 
 Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
-Log d. 14.12.20 uge 51
+Log d. 15.12.20 uge 51
 
 Sted: Hos Anne-Cathrine
 
 
 Dagsorden:
 - Dialog/viderearbejde med procesevaluering
+- Generelt bearbejdet mange forskellige emner, for at finpudse dem/rette sproget.
 
 
+Løs aftale til d. 16.12.20. Hvis man ønsker, mødes gruppen endnu en gang hos Anne-Cathrine.
 
 Fraværende: Lars, grundet sygdom
 ------------------------------------------------------------------------------------------------------------------------
