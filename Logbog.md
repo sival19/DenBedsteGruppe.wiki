@@ -344,3 +344,25 @@ Løs aftale til d. 16.12.20. Hvis man ønsker, mødes gruppen endnu en gang hos 
 
 Fraværende: Lars, grundet sygdom
 ------------------------------------------------------------------------------------------------------------------------
+Log d. 16.12.20 uge 51
+
+Sted: Hos Anne-Cathrine
+
+Dagsorden:
+- Arbejde med implementerings punktet.
+- Arbejde med diskussions punktet.
+- Arbejde med konklusions punktet.
+- Arbejde med perspektiverings punktet.
+
+
+Fraværende: Lars. Simon, grundet corona relaterede problemer, er han blevet nødsaget til at deltage elektronisk. 
+------------------------------------------------------------------------------------------------------------------------
+Log d. 17.12.20 uge 51
+
+Dagsorden:
+- Generelt arbejde med perfektionering af tidligere skrevne punkter.
+- Samtlige bilag og lign. bliver sorteret/får numre, bogstaver, så det bliver muligt at referer til dem.
+
+
+Fraværende: Lars - trods forsøg på at kontakte ham, har det ikke være muligt at få et svar.
+------------------------------------------------------------------------------------------------------------------------
