@@ -364,5 +364,5 @@ Dagsorden:
 - Samtlige bilag og lign. bliver sorteret/får numre, bogstaver, så det bliver muligt at referer til dem.
 
 
-Fraværende: Lars - trods forsøg på at kontakte ham, har det ikke være muligt at få et svar.
+Fraværende: 
 ------------------------------------------------------------------------------------------------------------------------
