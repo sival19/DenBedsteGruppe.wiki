@@ -364,5 +364,14 @@ Dagsorden:
 - Samtlige bilag og lign. bliver sorteret/får numre, bogstaver, så det bliver muligt at referer til dem.
 
 
-Fraværende: 
+Fraværende: Ingen
 ------------------------------------------------------------------------------------------------------------------------
+Log d. 18.12.20 uge 51
+
+Dagsorden:
+- Fælles gennemgang af de sidste forslag i rapporten
+- Det sidste formalia bliver rettet
+- Indsendelse af rapport
+
+Fraværende: Ingen
+------------------------------------------------------------------------------------------------------------------------ 
